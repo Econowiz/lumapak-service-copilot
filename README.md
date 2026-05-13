@@ -10,9 +10,11 @@ Recorded demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.
 
 ## Status
 
-Recorded v1 demo complete.
+Recorded v1 demo complete. Phase 2 consulting kit complete in the repo.
 
 The project has a locked data contract, golden demo path, mock knowledge base, seed CSV data, service-case schema, private SharePoint source setup, a Copilot Studio agent, and a working `CreateServiceCase` Power Automate action. The recorded demo proves the v1 path in the Copilot Studio test pane.
+
+Phase 2 does not add new deployed agent features. It packages the customer-engagement layer around the prototype: discovery, use-case scoring, business-case framing, governance, rollout, and repeatable agent patterns.
 
 ## What v1 Proves
 
@@ -30,6 +32,20 @@ The project has a locked data contract, golden demo path, mock knowledge base, s
 - No full ERP, CRM, dealer portal, or Azure AI Search integration in v1.
 - No claim that the prototype is fully production-compliant.
 
+## Phase 2 Consulting Kit
+
+The demo is intentionally a narrow working slice. It proves the Microsoft stack end to end; Phase 2 shows the discovery, prioritization, governance, and rollout layer around it.
+
+The consulting kit lives in [`docs/consulting-kit/`](docs/consulting-kit/). It contains fictional consulting deliverables for a portfolio prototype:
+
+- [Consulting kit overview](docs/consulting-kit/README.md)
+- [Discovery workshop agenda](docs/consulting-kit/discovery-workshop-agenda.md)
+- [Use-case scorecard](docs/consulting-kit/use-case-scorecard.md)
+- [Business-case one-pager](docs/consulting-kit/business-case-one-pager.md)
+- [Governance checklist](docs/consulting-kit/governance-checklist.md)
+- [90-day rollout plan](docs/consulting-kit/90-day-rollout-plan.md)
+- [Agent pattern library](docs/consulting-kit/agent-pattern-library.md)
+
 ## Repository Map
 
 ```text
@@ -38,6 +54,14 @@ lumapak-service-copilot/
   architecture/
     architecture-diagram.mmd
   docs/
+    consulting-kit/
+      README.md
+      discovery-workshop-agenda.md
+      use-case-scorecard.md
+      business-case-one-pager.md
+      governance-checklist.md
+      90-day-rollout-plan.md
+      agent-pattern-library.md
     implementation-notes.md
     knowledge-base-outline.md
     knowledge-base/
@@ -77,4 +101,4 @@ Project documentation is English-first. The demo includes one German exchange to
 
 ## Roadmap
 
-Review the recorded demo, add safe screenshots, and polish the case study in `docs/case-study.md`.
+Publish the project documentation package, then optionally create a `project site` project page that links to the recorded demo, case study, and Phase 2 consulting kit. Future product work would start with the structured warranty lookup flow described as a v2 candidate in the scorecard.

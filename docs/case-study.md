@@ -125,6 +125,19 @@ A short list of decisions that came up during the build:
 - **Validation-sensitive cross-reference is deliberate.** The demo serial `LP750-CH-10492` is a `PharmaLine` that can still surface `E142` because it includes the CartonPro infeed module. This forces the agent through a validation-sensitive escalation path on the centerpiece demo question rather than letting the answer be purely mechanical.
 - **The no-recommendation edge case is data-driven.** Two warranty records carry blank `recommended_spare_part` values so the agent can demonstrate the "no recommendation in record, offer escalation" behavior without ad hoc instruction text.
 
+## Consulting delivery layer
+
+The demo is intentionally a narrow working slice. It proves the Microsoft stack end to end; the Phase 2 consulting kit shows the discovery, prioritization, governance, and rollout layer around it.
+
+The kit is public, fictional, and separate from the deployed v1 scope. It does not imply extra agent features beyond the recorded demo. Instead, it shows the consulting artifacts that would surround a real engagement:
+
+- [`Discovery workshop agenda`](consulting-kit/discovery-workshop-agenda.md): a 90-minute structure for aligning service, dealer, quality, IT, documentation, and support stakeholders.
+- [`Use-case scorecard`](consulting-kit/use-case-scorecard.md): a weighted decision model for choosing what to build now, design next, defer, or reject.
+- [`Business-case one-pager`](consulting-kit/business-case-one-pager.md): mocked assumptions for estimating support capacity released, with explicit non-claims.
+- [`Governance checklist`](consulting-kit/governance-checklist.md): source ownership, permissions, FADP/GDPR awareness, validation-sensitive escalation, audit trail, ALM, and monitoring.
+- [`90-day rollout plan`](consulting-kit/90-day-rollout-plan.md): decision gates from discovery through pilot rollout.
+- [`Agent pattern library`](consulting-kit/agent-pattern-library.md): repeatable Microsoft Copilot Studio patterns for future workshops.
+
 ## Project facts
 
 - Stack: Microsoft Copilot Studio, SharePoint Online, Power Automate, Microsoft 365
@@ -143,3 +156,4 @@ A short list of decisions that came up during the build:
 - [SharePoint upload manifest](sharepoint-upload-manifest.md)
 - [Tenant build runbook](tenant-build-runbook.md)
 - [Architecture diagram](../architecture/architecture-diagram.mmd)
+- [Phase 2 consulting kit](consulting-kit/README.md)

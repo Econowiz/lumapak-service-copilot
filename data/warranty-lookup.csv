@@ -1,0 +1,11 @@
+serial_number,product_model,customer_or_dealer,country_region,installation_date,warranty_valid_until,last_service_date,open_case_count,recommended_spare_part,service_priority
+LP750-CH-10492,LP-750 PharmaLine,AlpinePack Service AG,CH,2025-02-14,2027-02-13,2026-04-18,1,LP-SP-70-BELT-INFEED-300,High
+LP720-DE-11804,LP-720 SealCheck,RheinPack Technik GmbH,DE,2024-09-03,2026-09-02,2026-03-21,0,LP-SP-72-SEAL-JAW-A,Normal
+LP700-CH-09731,LP-700 CartonPro,Helvetia Food Packaging AG,CH,2023-11-20,2025-11-19,2026-02-11,2,LP-SP-70-CARTON-GUIDE-L,High
+LP750-FR-10648,LP-750 PharmaLine,Valdor Pharma Services,FR,2025-06-12,2027-06-11,2026-01-29,0,LP-SP-75-VISION-LENS-KIT,Normal
+LP720-AT-08977,LP-720 SealCheck,AlpenSeal Service OG,AT,2023-04-04,2025-04-03,2025-12-16,1,,Normal
+LP700-IT-11592,LP-700 CartonPro,NordItalia Pack SRL,IT,2024-12-09,2026-12-08,2026-04-02,0,LP-SP-70-BELT-INFEED-300,Normal
+LP750-CH-12018,LP-750 PharmaLine,Limmat Pharma Packaging AG,CH,2026-01-22,2028-01-21,2026-04-27,0,LP-SP-75-VISION-LENS-KIT,High
+LP720-CH-10064,LP-720 SealCheck,Seeland Foods Service AG,CH,2024-03-18,2026-03-17,2026-03-05,3,LP-SP-72-VAC-PAD-SET,High
+LP700-DE-10221,LP-700 CartonPro,MainPack Service GmbH,DE,2024-07-30,2026-07-29,2026-02-24,0,,Normal
+LP750-NL-11170,LP-750 PharmaLine,DutchPharm Packaging BV,NL,2025-10-08,2027-10-07,2026-04-10,1,LP-SP-70-BELT-INFEED-300,Critical production stop

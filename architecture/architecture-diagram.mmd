@@ -1,0 +1,58 @@
+flowchart LR
+  dealer["Dealer / service team"]
+  channel["Teams channel or Copilot Studio test pane"]
+  agent["Copilot Studio agent<br/>LumaPak Service Copilot"]
+
+  subgraph knowledge["SharePoint knowledge"]
+    docs["Document library<br/>8 mock service documents"]
+    warrantyList["SharePoint List<br/>Warranty lookup"]
+    casesList["SharePoint List<br/>Service cases"]
+  end
+
+  subgraph flows["Agent flows / Power Automate"]
+    warrantyFlow["Warranty lookup flow<br/>Input: serial number<br/>Output: warranty status"]
+    caseFlow["Create service case flow<br/>Input: required case fields<br/>Output: case ID"]
+  end
+
+  subgraph publicArtifact["Project documentation artifact"]
+    repo["GitHub repo<br/>Mock docs, schemas, sample data"]
+    caseStudy["Case study and demo recording"]
+  end
+
+  dealer --> channel
+  channel --> agent
+  agent --> docs
+  agent --> warrantyFlow
+  warrantyFlow --> warrantyList
+  agent --> caseFlow
+  caseFlow --> casesList
+  repo -.documents source.-> docs
+  repo -.CSV seed data.-> warrantyList
+  repo -.schema.-> casesList
+  agent -.screenshots and demo.-> caseStudy
+
+  subgraph future["Future state, not v1"]
+    erp["ERP integration<br/>Assets, orders, spare parts"]
+    crm["CRM / Dynamics 365<br/>Accounts and support history"]
+    search["Azure AI Search<br/>Large-scale technical retrieval"]
+    portal["Dealer portal channel"]
+    analytics["Analytics dashboard<br/>Recurring issues and doc gaps"]
+  end
+
+  warrantyList -.future sync.-> erp
+  casesList -.future sync.-> crm
+  docs -.future indexing.-> search
+  agent -.future channel.-> portal
+  casesList -.future reporting.-> analytics
+
+  classDef current fill:#eef6ff,stroke:#2563eb,color:#111827
+  classDef store fill:#ecfdf5,stroke:#059669,color:#111827
+  classDef flow fill:#fff7ed,stroke:#ea580c,color:#111827
+  classDef future fill:#f8fafc,stroke:#94a3b8,color:#475569,stroke-dasharray: 4 4
+  classDef public fill:#f5f3ff,stroke:#7c3aed,color:#111827
+
+  class dealer,channel,agent current
+  class docs,warrantyList,casesList store
+  class warrantyFlow,caseFlow flow
+  class erp,crm,search,portal,analytics future
+  class repo,caseStudy public

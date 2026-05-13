@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+
+# Local notes and exports
+.env
+.env.*
+*.log
+
+# Generated media
+*.mp4
+*.mov

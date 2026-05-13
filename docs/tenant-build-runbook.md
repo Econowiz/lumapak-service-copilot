@@ -8,6 +8,20 @@ Expect the tenant phase to include waiting time. Microsoft 365 Developer Program
 
 Keep the repository clean: do not commit tenant URLs, user IDs, environment IDs, flow IDs, screenshots with account details, or private Microsoft configuration exports.
 
+## Access Reality Check
+
+Do not assume that the free Microsoft 365 Developer Program sandbox is available through a normal personal signup. Microsoft currently limits Microsoft 365 E5 developer subscriptions to qualified members such as paid Visual Studio Professional or Enterprise subscribers, ISV Success Program or eligible Microsoft AI Cloud Partner Program members, and Premier or Unified Support customers.
+
+Copilot Studio trial signup also expects a work or school account. If a personal email address is rejected, use a real Microsoft 365 business tenant account instead of retrying the same path.
+
+Recommended access order:
+
+1. Try Copilot Studio trial signup with a valid work or school account if one is already available.
+2. If no eligible account exists, create a small paid Microsoft 365 Business tenant, for example Microsoft 365 Business Basic in Switzerland, then start the Copilot Studio trial from that work account.
+3. Use the Microsoft 365 Developer Program sandbox only if eligibility is confirmed through Visual Studio, ISV Success, MAICPP, or Microsoft support entitlement.
+
+As of 2026-05-13, Microsoft's Swiss Business Basic page lists `CHF 4.90` per user/month with annual billing, plus VAT. Confirm price and billing term before purchase.
+
 ## Naming
 
 Use these names unless the tenant blocks them:
@@ -26,7 +40,9 @@ Use these names unless the tenant blocks them:
 
 ### 1. Tenant Access
 
-- Sign up for or confirm Microsoft 365 Developer Program access.
+- Try the Copilot Studio trial from an existing work or school account if available.
+- If that fails or no work account exists, create a small paid Microsoft 365 business tenant.
+- Use Microsoft 365 Developer Program only if eligibility for the E5 developer sandbox is confirmed.
 - Confirm that the tenant has SharePoint, Power Automate, and Copilot Studio access.
 - Start any required Copilot Studio trial.
 - Wait for license and environment propagation before troubleshooting missing UI options.
@@ -114,7 +130,21 @@ Record only after:
 
 ## Troubleshooting Notes
 
+- If Microsoft 365 Developer Program says the account does not qualify for a sandbox, stop using that path unless a qualifying Visual Studio, partner, or support entitlement exists.
+- If Copilot Studio rejects a personal email address, switch to a Microsoft 365 work or school account.
 - If SharePoint retrieval is weak, shorten the active source set to the troubleshooting document first, then add the other documents back.
 - If the German answer cites the right document but misses detail, verify the `Deutschsprachige Kurzzusammenfassung` section is indexed.
 - If the warranty lookup is inconsistent through natural language retrieval, force the golden path through the `LookupWarrantyBySerial` flow.
 - If service-case creation skips required fields, make the agent ask for missing values before tool call.
+
+## Access References Checked
+
+Checked on 2026-05-13:
+
+- Microsoft 365 Developer Program eligibility and FAQ
+  https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program
+  https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program-faq
+- Copilot Studio access and trial sign-up guidance
+  https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions
+- Microsoft 365 Business pricing in Switzerland
+  https://www.microsoft.com/de-ch/microsoft-365/business/microsoft-365-plans-and-pricing

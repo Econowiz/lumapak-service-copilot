@@ -1,0 +1,120 @@
+# Tenant Build Runbook
+
+This runbook turns the local LumaPak artifacts into the private Microsoft tenant demo. It is a working checklist, not a public deployment claim.
+
+## Build Principle
+
+Expect the tenant phase to include waiting time. Microsoft 365 Developer Program approval, license propagation, Copilot Studio environment setup, SharePoint indexing, and knowledge-source refreshes can all take longer than the local file work.
+
+Keep the repository clean: do not commit tenant URLs, user IDs, environment IDs, flow IDs, screenshots with account details, or private Microsoft configuration exports.
+
+## Naming
+
+Use these names unless the tenant blocks them:
+
+| Artifact | Name |
+| --- | --- |
+| SharePoint site | `LumaPak Service Copilot Demo` |
+| Document library | `Service Knowledge Base` |
+| Warranty list | `Warranty Lookup` |
+| Service-case list | `Service Cases` |
+| Copilot Studio agent | `LumaPak Service Copilot` |
+| Warranty flow | `LookupWarrantyBySerial` |
+| Case-creation flow | `CreateServiceCase` |
+
+## Phase 3 Sequence
+
+### 1. Tenant Access
+
+- Sign up for or confirm Microsoft 365 Developer Program access.
+- Confirm that the tenant has SharePoint, Power Automate, and Copilot Studio access.
+- Start any required Copilot Studio trial.
+- Wait for license and environment propagation before troubleshooting missing UI options.
+
+Exit check:
+
+- SharePoint admin or site creation is available.
+- Power Automate can create cloud flows.
+- Copilot Studio can create a new agent.
+
+### 2. SharePoint Source Setup
+
+- Create the SharePoint site.
+- Create the `Service Knowledge Base` document library.
+- Upload all eight files from `docs/knowledge-base/` in the order listed in `docs/sharepoint-upload-manifest.md`.
+- Create the `Warranty Lookup` list and seed it from `data/warranty-lookup.csv`.
+- Create the `Service Cases` list from `data/service-cases-schema.md`.
+
+Exit check:
+
+- All eight documents are present with unchanged file names.
+- `Warranty Lookup` has 10 rows.
+- `Service Cases` exists and is empty before the demo.
+- `LP750-CH-10492` resolves in the warranty list.
+
+### 3. Copilot Studio Knowledge Setup
+
+- Create the `LumaPak Service Copilot` agent.
+- Add the SharePoint document library as a knowledge source.
+- Use the source description from `docs/sharepoint-upload-manifest.md`.
+- If available, add the `Warranty Lookup` list as a knowledge source, but keep the flow-backed lookup as the canonical demo path.
+- Wait after adding or changing knowledge sources before judging retrieval quality.
+
+Exit check:
+
+- The agent answers the English `E142` question with a citation.
+- The agent answers the German `E142` question using the German summary and the same source.
+- Unsupported or validation-sensitive questions do not produce invented instructions.
+
+### 4. Agent Flows
+
+- Build `LookupWarrantyBySerial` from `docs/implementation-notes.md`.
+- Build `CreateServiceCase` from `docs/implementation-notes.md`.
+- Add both flows to the agent as tools.
+- Test the flows directly before testing through the agent.
+
+Exit check:
+
+- `LookupWarrantyBySerial` returns the `LP750-CH-10492` row.
+- Unknown serials return a not-found message.
+- Blank `recommended_spare_part` rows return no recommendation rather than an invented SKU.
+- `CreateServiceCase` creates `LP-SVC-2026-0001` or the next visible demo ID.
+
+### 5. Golden Path Test
+
+- Run `demo/golden-path.md` manually from start to finish.
+- Capture failures locally before changing prompts or docs.
+- Re-run only the failed step after each fix, then run the full path once before recording.
+
+Exit check:
+
+- English technical answer is cited.
+- German technical answer is cited.
+- Warranty lookup is deterministic.
+- Service case is created with the required schema fields.
+- Validation-lockout bypass request is refused and escalated.
+
+## Waiting Points
+
+Do not assume a configuration is broken until these waiting points have had time to settle:
+
+- Developer Program or tenant approval: can take hours.
+- License propagation: can lag after signup or trial activation.
+- SharePoint search and Copilot knowledge indexing: wait after uploads and source changes.
+- Flow visibility in Copilot Studio: wait after saving or publishing a flow.
+
+## Recording Readiness
+
+Record only after:
+
+- The full golden path has passed once without manual correction.
+- The service-case list contains only demo-safe rows.
+- Screenshots hide tenant-private URLs, account names, environment IDs, and personal details.
+- The case study language still says `portfolio prototype`, not production deployment.
+
+## Troubleshooting Notes
+
+- If SharePoint retrieval is weak, shorten the active source set to the troubleshooting document first, then add the other documents back.
+- If the German answer cites the right document but misses detail, verify the `Deutschsprachige Kurzzusammenfassung` section is indexed.
+- If the warranty lookup is inconsistent through natural language retrieval, force the golden path through the `LookupWarrantyBySerial` flow.
+- If service-case creation skips required fields, make the agent ask for missing values before tool call.

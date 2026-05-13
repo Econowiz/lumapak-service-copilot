@@ -46,6 +46,7 @@ lumapak-service-copilot/
       spare-parts-catalog-2026.md
       warranty-terms-certified-dealers.md
     sharepoint-upload-manifest.md
+    tenant-build-runbook.md
   data/
     data-contract.md
     error-codes.csv
@@ -72,4 +73,4 @@ Project documentation is English-first. The demo includes one German exchange to
 
 ## Roadmap
 
-Use `docs/sharepoint-upload-manifest.md` and `docs/implementation-notes.md` to build the private Microsoft tenant demo.
+Use `docs/tenant-build-runbook.md`, `docs/sharepoint-upload-manifest.md`, and `docs/implementation-notes.md` to build the private Microsoft tenant demo.

@@ -92,7 +92,7 @@ Columns:
 | `issue_category` | Choice |
 | `priority` | Choice |
 | `description` | Multiple lines text |
-| `source_document_cited` | Single line text |
+| `source_document_cited` | Single line text, required when the case follows a cited technical answer |
 | `status` | Choice |
 | `created_date` | Date and time |
 | `assigned_team` | Choice |
@@ -187,7 +187,7 @@ Input:
 | `issue_category` | Text | Yes |
 | `priority` | Text | Yes |
 | `description` | Text | Yes |
-| `source_document_cited` | Text | No |
+| `source_document_cited` | Text | Yes when applicable |
 
 Logic:
 
@@ -223,6 +223,7 @@ Required checks:
 - `E142` answer cites `LP-700 Troubleshooting and Error Codes`.
 - German `E142` answer matches the same source-backed fact.
 - `LP750-CH-10492` returns the expected warranty row.
+- Expired warranty scenarios compare `warranty_valid_until` against the demo date or recording date.
 - Unknown serial numbers are not invented.
 - A serial with blank `recommended_spare_part` says no recommendation is available.
 - Service-case creation asks for missing required fields.

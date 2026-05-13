@@ -41,7 +41,7 @@ Escalate when:
 | Issue category | Yes | `Mechanical issue` |
 | Priority | Yes | `High` |
 | Description | Yes | `E142 occurred three times in the last 24 hours after the infeed belt was inspected.` |
-| Source document cited | Recommended | `LP-700 Troubleshooting and Error Codes` |
+| Source document cited | Yes when applicable | `LP-700 Troubleshooting and Error Codes` |
 
 ## Priority Guide
 

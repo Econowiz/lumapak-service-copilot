@@ -33,7 +33,7 @@ Before clearing a jam or inspecting a guard, follow the site's safety procedure.
 | Applies to | `LP-700 CartonPro`; `LP-750 PharmaLine` when configured with CartonPro infeed module |
 | First recommended action | Stop the line according to site safety procedure; clear the jam; inspect carton blanks; check guide alignment; confirm infeed belt tracking |
 | Spare part | `LP-SP-70-BELT-INFEED-300` |
-| Escalation trigger | Recurring more than twice in one shift or on validation-sensitive pharma runs |
+| Escalation trigger | Recurring more than twice in one shift, appearing after guide alignment, or occurring on validation-sensitive pharma runs |
 
 ## Error-Code Reference
 
@@ -42,7 +42,7 @@ Before clearing a jam or inspecting a guard, follow the site's safety procedure.
 | `E101` | Mechanical issue | `LP-700 CartonPro` | Carton magazine low or empty | Refill the carton magazine and confirm blank orientation | None | If warning remains after refill |
 | `E118` | Mechanical issue | `LP-700 CartonPro` | Carton blank skew at infeed | Check blank stack alignment and adjust the guide rail position | `LP-SP-70-CARTON-GUIDE-L` | If skew repeats after guide adjustment |
 | `E127` | Mechanical issue | `LP-700 CartonPro` | Infeed belt tracking deviation | Inspect belt tension and align the tracking roller | `LP-SP-70-BELT-INFEED-300` | If belt drifts again after adjustment |
-| `E142` | Mechanical issue | `LP-700 CartonPro` | Carton infeed jam at station 3 | Stop the line according to site safety procedure; clear the jam; inspect carton blanks; check guide alignment; confirm infeed belt tracking | `LP-SP-70-BELT-INFEED-300` | If recurring more than twice in one shift or on validation-sensitive pharma runs |
+| `E142` | Mechanical issue | `LP-700 CartonPro` | Carton infeed jam at station 3 | Stop the line according to site safety procedure; clear the jam; inspect carton blanks; check guide alignment; confirm infeed belt tracking | `LP-SP-70-BELT-INFEED-300` | If recurring more than twice in one shift, appearing after guide alignment, or occurring on validation-sensitive pharma runs |
 | `E166` | Mechanical issue | `LP-700 CartonPro` | Discharge conveyor backup detected | Clear downstream cartons and verify the discharge sensor state | None | If backup occurs without downstream blockage |
 | `E184` | Mechanical issue | `LP-750 PharmaLine` | Pharma carton transfer hesitation | Check transfer timing and verify the CartonPro infeed module status | `LP-SP-70-CARTON-GUIDE-R` | If hesitation appears during validated batch run |
 | `E248` | Pneumatic and vacuum issue | `LP-700 CartonPro` | Carton pick vacuum unstable | Check suction cup seating and inspect the vacuum manifold | `LP-SP-70-PICK-CUP-SET` | If vacuum instability repeats after cup cleaning |
@@ -64,9 +64,17 @@ Escalate to second-level service support when:
 - a dealer requests advice to bypass a safety, quality, or validation lockout
 - the serial number or installed configuration cannot be verified
 
+## Deutschsprachige Kurzzusammenfassung
+
+Fehlercode `E142` bedeutet einen Kartonzufuehrungsstau an Station 3 bei der `LP-700 CartonPro`.
+
+Erste Massnahmen: Linie gemaess der lokalen Sicherheitsanweisung stoppen, Stau entfernen, Kartonzuschnitte pruefen, Fuehrungsausrichtung kontrollieren und Lauf des Zufuehrbands bestaetigen.
+
+Eskalieren Sie den Fall, wenn der Fehler mehr als zweimal in einer Schicht auftritt, nach der Fuehrungsausrichtung erneut erscheint oder eine validierungssensitive Pharma-Verpackungslinie betroffen ist.
+
 ## Source Facts for Copilot
 
 - `E142` means carton infeed jam at station 3.
 - `E142` first actions are: stop the line, clear the jam, inspect carton blanks, check guide alignment, and confirm infeed belt tracking.
 - `E142` can apply to `LP-750 PharmaLine` when configured with the CartonPro infeed module.
-- Recurring `E142` should trigger service-case creation.
+- `E142` should trigger service-case creation when it recurs more than twice in one shift, appears after guide alignment, or occurs on a validation-sensitive pharma run.

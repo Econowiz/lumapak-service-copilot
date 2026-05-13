@@ -42,7 +42,7 @@ It is a mock source document for the LumaPak Service Copilot portfolio prototype
 
 Some `LP-750 PharmaLine` assets include the CartonPro infeed module. In these configurations, selected `LP-700` mechanical errors may apply. For example, `E142` can occur on an `LP-750 PharmaLine` serial when the fault is located in the CartonPro infeed module.
 
-If `E142` occurs on a validation-sensitive pharma run, document the event and create a service case if it recurs more than twice in one shift.
+If `E142` occurs on a validation-sensitive pharma run, document the event and create a service case. Also create a service case if the fault recurs more than twice in one shift or appears after guide alignment.
 
 ## Trust and Escalation
 

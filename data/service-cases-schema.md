@@ -19,7 +19,7 @@ The service-case list captures structured escalation requests created by the Cop
 | Issue category | Choice | Yes | Derived | Mechanical issue, Pneumatic and vacuum issue, Sensor camera and vision issue, Controller firmware HMI and communication issue, Safety interlock and validation issue |
 | Priority | Choice | Yes | Normal | `Low`, `Normal`, `High`, `Critical production stop` |
 | Description | Multiple lines text | Yes | None | User-provided issue summary |
-| Source document cited | Single line text | No | None | Example: `LP-700 Troubleshooting and Error Codes` |
+| Source document cited | Single line text | Yes when applicable | None | Example: `LP-700 Troubleshooting and Error Codes` |
 | Status | Choice | Yes | New | `New`, `Triage`, `Awaiting dealer info`, `Assigned`, `Resolved` |
 | Created date | Date and time | Yes | Current timestamp | Set by workflow |
 | Assigned team | Choice | Yes | Second-level service support | Routing target |

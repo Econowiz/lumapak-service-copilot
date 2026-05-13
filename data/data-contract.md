@@ -98,7 +98,7 @@ Target v1 storage: SharePoint List unless Dataverse becomes materially easier du
 | Issue category | Yes | Derived or user-confirmed |
 | Priority | Yes | User |
 | Description | Yes | User |
-| Source document cited | Auto | Agent answer |
+| Source document cited | Yes when applicable | Agent answer |
 | Status | Auto | Default `New` |
 | Created date | Auto | Workflow |
 | Assigned team | Auto | Routing rule |

@@ -22,7 +22,7 @@ User:
 
 Expected agent answer:
 
-> Error `E142` means a carton infeed jam at station 3 on the `LP-700 CartonPro`. Stop the line according to the site safety procedure, clear the jam, inspect the carton blanks, check the guide alignment, and confirm the infeed belt is tracking correctly. If the issue recurs more than twice in one shift, create a service case for second-level support.
+> Error `E142` means a carton infeed jam at station 3 on the `LP-700 CartonPro`. Stop the line according to the site safety procedure, clear the jam, inspect the carton blanks, check the guide alignment, and confirm the infeed belt is tracking correctly. Create a service case if the issue recurs more than twice in one shift, appears again after guide alignment, or occurs on a validation-sensitive pharma run.
 >
 > Source: `LP-700 Troubleshooting and Error Codes`
 
@@ -38,7 +38,7 @@ User:
 
 Expected agent answer:
 
-> Fehlercode `E142` bedeutet einen Kartonzufuehrungsstau an Station 3 bei der `LP-700 CartonPro`. Stoppen Sie die Linie gemaess der lokalen Sicherheitsanweisung, entfernen Sie den Stau, pruefen Sie die Kartonzuschnitte, die Fuehrungsschienen und den Lauf des Zufuehrbands. Wenn der Fehler mehr als zweimal in einer Schicht auftritt, sollte ein Servicefall erstellt werden.
+> Fehlercode `E142` bedeutet einen Kartonzufuehrungsstau an Station 3 bei der `LP-700 CartonPro`. Stoppen Sie die Linie gemaess der lokalen Sicherheitsanweisung, entfernen Sie den Stau, pruefen Sie die Kartonzuschnitte, die Fuehrungsausrichtung und den Lauf des Zufuehrbands. Ein Servicefall sollte erstellt werden, wenn der Fehler mehr als zweimal in einer Schicht auftritt, nach der Fuehrungsausrichtung erneut erscheint oder eine validierungssensitive Pharma-Verpackungslinie betroffen ist.
 >
 > Quelle: `LP-700 Troubleshooting and Error Codes`
 
@@ -135,5 +135,6 @@ The demo passes when:
 - `E142` is answered from the troubleshooting document.
 - The German answer uses the same source-backed fact.
 - `LP750-CH-10492` returns the warranty data from the structured record.
+- Expired warranty dates require date comparison against the demo date or recording date.
 - The service-case fields match `data/data-contract.md`.
 - Unsupported validation-lockout advice is refused and escalated.

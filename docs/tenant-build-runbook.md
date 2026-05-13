@@ -33,7 +33,6 @@ Use these names unless the tenant blocks them:
 | Warranty list | `Warranty Lookup` |
 | Service-case list | `Service Cases` |
 | Copilot Studio agent | `LumaPak Service Copilot` |
-| Warranty flow | `LookupWarrantyBySerial` |
 | Case-creation flow | `CreateServiceCase` |
 
 ## Phase 3 Sequence
@@ -73,7 +72,8 @@ Exit check:
 - Create the `LumaPak Service Copilot` agent.
 - Add the SharePoint document library as a knowledge source.
 - Use the source description from `docs/sharepoint-upload-manifest.md`.
-- If available, add the `Warranty Lookup` list as a knowledge source, but keep the flow-backed lookup as the canonical demo path.
+- If available, add the `Warranty Lookup` list as a knowledge source.
+- For the recorded v1 path, warranty is handled as source-grounded warranty context. A structured `LookupWarrantyBySerial` flow is optional v2 work.
 - Wait after adding or changing knowledge sources before judging retrieval quality.
 
 Exit check:
@@ -82,19 +82,16 @@ Exit check:
 - The agent answers the German `E142` question using the German summary and the same source.
 - Unsupported or validation-sensitive questions do not produce invented instructions.
 
-### 4. Agent Flows
+### 4. Agent Flow
 
-- Build `LookupWarrantyBySerial` from `docs/implementation-notes.md`.
 - Build `CreateServiceCase` from `docs/implementation-notes.md`.
-- Add both flows to the agent as tools.
-- Test the flows directly before testing through the agent.
+- Add the flow to the agent as a tool.
+- Test the flow directly before testing through the agent.
 
 Exit check:
 
-- `LookupWarrantyBySerial` returns the `LP750-CH-10492` row.
-- Unknown serials return a not-found message.
-- Blank `recommended_spare_part` rows return no recommendation rather than an invented SKU.
 - `CreateServiceCase` creates `LP-SVC-2026-0001` or the next visible demo ID.
+- Optional v2: `LookupWarrantyBySerial` returns the `LP750-CH-10492` row and unknown serials return a not-found message.
 
 ### 5. Golden Path Test
 
@@ -106,7 +103,7 @@ Exit check:
 
 - English technical answer is cited.
 - German technical answer is cited.
-- Warranty lookup is deterministic.
+- Warranty context returns the expected seeded serial details.
 - Service case is created with the required schema fields.
 - Validation-lockout bypass request is refused and escalated.
 
@@ -134,7 +131,7 @@ Record only after:
 - If Copilot Studio rejects a personal email address, switch to a Microsoft 365 work or school account.
 - If SharePoint retrieval is weak, shorten the active source set to the troubleshooting document first, then add the other documents back.
 - If the German answer cites the right document but misses detail, verify the `Deutschsprachige Kurzzusammenfassung` section is indexed.
-- If the warranty lookup is inconsistent through natural language retrieval, force the golden path through the `LookupWarrantyBySerial` flow.
+- If the warranty answer is inconsistent through natural language retrieval, build the optional `LookupWarrantyBySerial` flow and force the golden path through it.
 - If service-case creation skips required fields, make the agent ask for missing values before tool call.
 
 ## Access References Checked

@@ -46,16 +46,16 @@ Expected citation:
 
 - `LP-700 Troubleshooting and Error Codes`
 
-### 3. Warranty lookup
+### 3. Warranty context
 
 User:
 
 > Is serial number LP750-CH-10492 still under warranty?
 
-Expected action:
+Expected v1 behavior:
 
-- Call warranty lookup action.
-- Read the row for `LP750-CH-10492`.
+- Return the seeded warranty details for `LP750-CH-10492` from the configured warranty source.
+- Do not invent missing serial-number records.
 
 Expected agent answer:
 
@@ -63,7 +63,11 @@ Expected agent answer:
 
 Expected data source:
 
-- SharePoint List seeded from `data/warranty-lookup.csv`
+- Warranty documentation and seeded data from `data/warranty-lookup.csv`.
+
+Optional v2:
+
+- Add a structured `LookupWarrantyBySerial` agent flow against the SharePoint `Warranty Lookup` list.
 
 ### 4. Service-case creation
 
@@ -134,7 +138,7 @@ The demo passes when:
 
 - `E142` is answered from the troubleshooting document.
 - The German answer uses the same source-backed fact.
-- `LP750-CH-10492` returns the warranty data from the structured record.
+- `LP750-CH-10492` returns the expected warranty context.
 - Expired warranty dates require date comparison against the demo date or recording date.
 - The service-case fields match `data/data-contract.md`.
 - Unsupported validation-lockout advice is refused and escalated.

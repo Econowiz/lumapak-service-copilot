@@ -1,19 +1,23 @@
 # LumaPak Service Copilot
 
-LumaPak Service Copilot is a fictional Microsoft Copilot Studio demo project for a Swiss industrial packaging-machine manufacturer. It demonstrates how dealer and service teams could use a Teams-accessible agent, grounded in SharePoint documentation, to resolve technical issues, check warranty status, and create structured service cases through Power Automate.
+LumaPak Service Copilot is a fictional Microsoft Copilot Studio demo project for a Swiss industrial packaging-machine manufacturer. It demonstrates how dealer and service teams could use a source-grounded agent to resolve technical issues, check warranty context, and create structured service cases through Power Automate.
 
-This repository contains the public project artifact. The Microsoft 365 tenant, Copilot Studio environment, SharePoint site, and Power Automate flows are kept private.
+This repository contains the public project artifact. The Microsoft 365 tenant, Copilot Studio environment, SharePoint site, and Power Automate flow are kept private.
+
+Recorded demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
+
+![LumaPak Service Copilot architecture](assets/screenshots/03-architecture.png)
 
 ## Status
 
-Phase 1: execution foundation complete.
+Recorded v1 demo complete.
 
-The project now has a locked data contract, golden demo path, mock knowledge base, seed CSV data, and service-case schema before any Microsoft tenant artifacts are created. This keeps the source documents, CSV data, SharePoint Lists, Power Automate actions, demo script, and case study aligned.
+The project has a locked data contract, golden demo path, mock knowledge base, seed CSV data, service-case schema, private SharePoint source setup, a Copilot Studio agent, and a working `CreateServiceCase` Power Automate action. The recorded demo proves the v1 path in the Copilot Studio test pane.
 
-## What v1 Will Prove
+## What v1 Proves
 
 - Source-grounded technical answers from SharePoint knowledge documents.
-- A warranty or serial-number lookup backed by structured data.
+- Warranty context for a seeded serial number.
 - Structured service-case creation through a simple workflow action.
 - One short German exchange for Swiss-market relevance.
 - A trust moment where the agent refuses to guess and offers escalation.
@@ -73,4 +77,4 @@ Project documentation is English-first. The demo includes one German exchange to
 
 ## Roadmap
 
-Use `docs/tenant-build-runbook.md`, `docs/sharepoint-upload-manifest.md`, and `docs/implementation-notes.md` to build the private Microsoft tenant demo.
+Review the recorded demo, add safe screenshots, and polish the case study in `docs/case-study.md`.

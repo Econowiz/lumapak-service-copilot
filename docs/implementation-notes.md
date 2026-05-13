@@ -118,10 +118,13 @@ Knowledge sources:
 
 Tools:
 
-- `LookupWarrantyBySerial`
 - `CreateServiceCase`
 
-## Agent Flow 1: LookupWarrantyBySerial
+## Optional V2 Agent Flow: LookupWarrantyBySerial
+
+Status:
+
+Not implemented in the recorded v1 demo. The recorded demo uses source-grounded warranty context for `LP750-CH-10492`. This flow remains the preferred v2 improvement if the prototype needs deterministic serial-number lookup through a SharePoint List.
 
 Purpose:
 
@@ -165,7 +168,7 @@ Flow requirement:
 
 Return through `Respond to the agent` in real time.
 
-## Agent Flow 2: CreateServiceCase
+## Agent Flow 1: CreateServiceCase
 
 Purpose:
 

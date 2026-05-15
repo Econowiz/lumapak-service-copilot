@@ -8,7 +8,7 @@ Intended audience: certified dealers, service coordinators, and second-level ser
 
 This document defines how certified dealers escalate unresolved technical issues to LumaPak second-level support.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real support policy.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 
@@ -54,7 +54,7 @@ Escalate when:
 
 ## Golden Demo Case
 
-The golden demo case should be created with:
+The recorded support case should be created with:
 
 - dealer company: `AlpinePack Service AG`
 - contact person: `Lena Keller`

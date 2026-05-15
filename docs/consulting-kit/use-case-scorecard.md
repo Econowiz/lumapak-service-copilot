@@ -97,7 +97,7 @@ Override rule: any use case with unresolved safety, validation, personal data, o
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Dealer troubleshooting agent | 4 | 5 | 4 | 4 | 4 | 4.30 | Build now |
 | Structured warranty lookup flow | 4 | 4 | 3 | 4 | 3 | 3.75 | Design next |
-| Service-case creation | 4 | 5 | 4 | 4 | 4 | 4.30 | Build now, proven in v1 |
+| Service-case creation | 4 | 5 | 4 | 4 | 4 | 4.30 | Build now, proven in the recorded path |
 | Validation-sensitive escalation assistant | 5 | 4 | 4 | 2 | 3 | 3.95 | Design next with quality owner |
 | Predictive maintenance from telemetry | 5 | 2 | 1 | 3 | 3 | 2.95 | Defer |
 
@@ -113,7 +113,7 @@ This is a strong v2 candidate. It has clear business value, but the customer mus
 
 ### Service-Case Creation
 
-This is already proven in the recorded v1 slice through the `CreateServiceCase` flow. In production, it should generate IDs dynamically, validate fields, and integrate with the customer's case-management system.
+This is already proven in the recorded support path through the `CreateServiceCase` flow. In production, it should generate IDs dynamically, validate fields, and integrate with the customer's case-management system.
 
 ### Validation-Sensitive Escalation Assistant
 

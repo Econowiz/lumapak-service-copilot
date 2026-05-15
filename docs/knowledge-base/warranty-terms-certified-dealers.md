@@ -8,7 +8,7 @@ Intended audience: certified dealers, service coordinators, and support agents
 
 This document explains warranty lookup, entitlement interpretation, and dealer support boundaries for certified LumaPak dealers.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real warranty agreement.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 

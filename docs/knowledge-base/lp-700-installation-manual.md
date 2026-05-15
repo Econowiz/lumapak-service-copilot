@@ -8,7 +8,7 @@ Intended audience: certified dealers, field service engineers, and second-level 
 
 This document covers installation and commissioning notes for the `LP-700 CartonPro` and the CartonPro infeed module used in selected `LP-750 PharmaLine` configurations.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real machine manual.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 

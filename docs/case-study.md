@@ -4,7 +4,7 @@
 
 LumaPak Service Copilot is a Microsoft Copilot Studio demo project. It shows how dealer and service teams at a Swiss packaging-machine manufacturer can resolve technical issues, check warranty context, and create structured service cases through an agent grounded in SharePoint documentation and connected to a deterministic Power Automate workflow.
 
-Recorded demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
+Recorded walkthrough: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
 
 ## Business problem
 
@@ -24,14 +24,14 @@ LumaPak Service Copilot shortens that loop. Dealers and service teams ask the ag
 | --- | --- |
 | Source-grounded technical answers | Copilot Studio agent grounded on a SharePoint document library with 8 service documents |
 | Multilingual support | English first, with one German source-grounded exchange for Swiss-market relevance |
-| Warranty context | Source-grounded response from seeded warranty documentation and demo records |
+| Warranty context | Source-grounded response from seeded warranty documentation and support records |
 | Service-case creation | Power Automate agent flow that writes the golden-path case to a SharePoint List |
 | Unsafe-action refusal | Explicit instruction and source-document content that block validation-lockout and safety-bypass advice |
 | Audit trail | Every service case carries source-document attribution, timestamp, and assigned team |
 
 ## Architecture
 
-The v1 architecture is a focused service-desk workflow on Microsoft Cloud:
+The architecture is a focused service-desk workflow on Microsoft Cloud:
 
 ![LumaPak Service Copilot architecture](../assets/screenshots/03-architecture.png)
 
@@ -39,7 +39,7 @@ The v1 architecture is a focused service-desk workflow on Microsoft Cloud:
 - SharePoint Online document library (`Service Knowledge Base`)
 - SharePoint List (`Service Cases`)
 - Power Automate agent flow: `CreateServiceCase`
-- Demo channel: Copilot Studio test pane
+- Recorded channel: Copilot Studio test pane
 
 Roadmap:
 
@@ -53,9 +53,9 @@ Roadmap:
 
 Full diagram with current state and future state: [`architecture/architecture-diagram.mmd`](../architecture/architecture-diagram.mmd).
 
-## The demo
+## The support path
 
-The 90-second demo path covers five behaviors, defined in [`demo/golden-path.md`](../demo/golden-path.md):
+The recorded support path covers five behaviors, defined in [`demo/golden-path.md`](../demo/golden-path.md):
 
 1. **Grounded technical answer.** A dealer asks `What does error E142 mean on the LP-700?` The agent answers with the meaning, recommended first actions, and escalation triggers, citing `LP-700 Troubleshooting and Error Codes`.
 2. **German exchange.** The same fact, asked in German. The agent answers in German with the same citation. The source document carries a German short summary so the answer is grounded, not just runtime-translated.
@@ -84,9 +84,9 @@ A strict data contract precedes any agent configuration. Canonical names live in
 - 10 warranty records spanning active, recently expired, and long-expired states
 - One service-case schema for SharePoint List storage
 
-Eight mock source documents live in [`docs/knowledge-base/`](knowledge-base/):
+Eight source documents live in [`docs/knowledge-base/`](knowledge-base/):
 
-| Document | Role in the demo |
+| Document | Role in the support path |
 | --- | --- |
 | `LP-700 Installation Manual` | Station 3 context for `E142` |
 | `LP-700 Troubleshooting and Error Codes` | Primary `E142` source, English and German |
@@ -97,7 +97,7 @@ Eight mock source documents live in [`docs/knowledge-base/`](knowledge-base/):
 | `Preventive Maintenance Checklist` | 500-hour maintenance and repeated-jam support |
 | `Dealer Escalation Process` | Service-case creation and escalation rules |
 
-Every fact cited in the demo path resolves to exactly one source document. Every spare-part SKU mentioned in any document resolves to the parts catalog. Every error code referenced resolves to the error-codes table. The consistency pass is committed to the repo.
+Every fact cited in the support path resolves to a source document. Every spare-part SKU mentioned in any document resolves to the parts catalog. Every error code referenced resolves to the error-codes table. The consistency pass is committed to the repo.
 
 ## Governance and trust
 
@@ -111,29 +111,29 @@ For a Swiss B2B context, the governance story matters as much as the technical o
 
 **Data residency.** A real rollout would confirm Microsoft tenant geography, Power Platform environment region, and customer-specific compliance requirements before production use. This matters for FADP-regulated workloads and customers in pharma, food, and public-sector verticals.
 
-**Tenant separation.** This repository contains only mock data and planning artifacts. Tenant URLs, account names, environment IDs, flow IDs, and screenshots with private tenant details are kept in the private build environment.
+**Tenant separation.** This repository contains only scenario data and planning artifacts. Tenant URLs, account names, environment IDs, flow IDs, and screenshots with private tenant details are kept in the private build environment.
 
-**Audit trail.** Service cases are written to a SharePoint List with a case ID, timestamp, source-document attribution, and routing target. The list itself is the audit surface for v1.
+**Audit trail.** Service cases are written to a SharePoint List with a case ID, timestamp, source-document attribution, and routing target. The list itself is the audit surface for the recorded path.
 
 ## Design choices worth calling out
 
 A short list of decisions that came up during the build:
 
-- **Data contract before configuration.** The first artifact in the repo is `data/data-contract.md`, not a Copilot Studio agent. Retrieval, flows, and the demo story all fail if the names drift. Locking the contract early was cheaper than fixing drift later.
+- **Data contract before configuration.** The first artifact in the repo is `data/data-contract.md`, not a Copilot Studio agent. Retrieval, flows, and the support story all fail if the data is not clean and consistent. Locking the contract early was cheaper than fixing data drift later.
 - **Source authoring in Markdown, tenant indexing in DOCX.** Markdown is the right repo format for review and version control. SharePoint and Copilot Studio retrieval index DOCX more reliably. Both formats live side by side: Markdown in the repo, DOCX uploaded to the SharePoint library.
-- **Distinct fictional domain.** The product family, SKU style, and document set are written to look credibly industrial while staying clear of any real company's actual product line.
-- **Validation-sensitive cross-reference is deliberate.** The demo serial `LP750-CH-10492` is a `PharmaLine` that can still surface `E142` because it includes the CartonPro infeed module. This forces the agent through a validation-sensitive escalation path on the centerpiece demo question rather than letting the answer be purely mechanical.
+- **Distinct scenario domain.** The product family, SKU style, and document set are written to look credibly industrial while staying clear of any real company's actual product line.
+- **Validation-sensitive cross-reference is deliberate.** The tested serial `LP750-CH-10492` is a `PharmaLine` that can still surface `E142` because it includes the CartonPro infeed module. This forces the agent through a validation-sensitive escalation path rather than letting the answer be purely mechanical.
 - **The no-recommendation edge case is data-driven.** Two warranty records carry blank `recommended_spare_part` values so the agent can demonstrate the "no recommendation in record, offer escalation" behavior without ad hoc instruction text.
 
 ## Consulting delivery layer
 
-The demo is intentionally a narrow working slice. It proves the Microsoft stack end to end; the Phase 2 consulting kit shows the discovery, prioritization, governance, and rollout layer around it.
+The recorded path proves the Microsoft stack end to end; the consulting kit shows the discovery, prioritization, governance, and rollout layer around it.
 
-The kit is public, fictional, and separate from the deployed v1 scope. It does not imply extra agent features beyond the recorded demo. Instead, it shows the consulting artifacts that would surround a real engagement:
+The kit is separate from the deployed agent scope. It shows the consulting artifacts that would surround a real engagement:
 
 - [`Discovery workshop agenda`](consulting-kit/discovery-workshop-agenda.md): a 90-minute structure for aligning service, dealer, quality, IT, documentation, and support stakeholders.
 - [`Use-case scorecard`](consulting-kit/use-case-scorecard.md): a weighted decision model for choosing what to build now, design next, defer, or reject.
-- [`Business-case one-pager`](consulting-kit/business-case-one-pager.md): mocked assumptions for estimating support capacity released, with explicit non-claims.
+- [`Business-case one-pager`](consulting-kit/business-case-one-pager.md): modeled assumptions for estimating support workload and released capacity.
 - [`Governance checklist`](consulting-kit/governance-checklist.md): source ownership, permissions, FADP/GDPR awareness, validation-sensitive escalation, audit trail, ALM, and monitoring.
 - [`90-day rollout plan`](consulting-kit/90-day-rollout-plan.md): decision gates from discovery through pilot rollout.
 - [`Agent pattern library`](consulting-kit/agent-pattern-library.md): repeatable Microsoft Copilot Studio patterns for future workshops.
@@ -141,19 +141,19 @@ The kit is public, fictional, and separate from the deployed v1 scope. It does n
 ## Project facts
 
 - Stack: Microsoft Copilot Studio, SharePoint Online, Power Automate, Microsoft 365
-- Fictional company: LumaPak AG, Swiss manufacturer of industrial packaging machines for pharma and food producers
-- Demo language: English with one German exchange
-- Recorded demo: https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612
+- Scenario company: LumaPak AG, Swiss manufacturer of industrial packaging machines for pharma and food producers
+- Recorded language: English with one German exchange
+- Recorded walkthrough: https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612
 - Repository: this directory
 
 ## Related artifacts
 
 - [Data contract](../data/data-contract.md)
-- [Golden demo path](../demo/golden-path.md)
+- [Recorded support path](../demo/golden-path.md)
 - [Service-case schema](../data/service-cases-schema.md)
 - [Knowledge-base outline](knowledge-base-outline.md)
 - [Implementation notes](implementation-notes.md)
 - [SharePoint upload manifest](sharepoint-upload-manifest.md)
 - [Tenant build runbook](tenant-build-runbook.md)
 - [Architecture diagram](../architecture/architecture-diagram.mmd)
-- [Phase 2 consulting kit](consulting-kit/README.md)
+- [Consulting kit](consulting-kit/README.md)

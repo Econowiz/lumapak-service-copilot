@@ -8,7 +8,7 @@ Intended audience: certified dealers, field service engineers, and second-level 
 
 This document lists selected troubleshooting guidance and error codes for the `LP-700 Series`. It includes mechanical, pneumatic, sensor, controller, and safety-related examples used by the LumaPak Service Copilot demo.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real machine manual.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This checklist defines the minimum governance questions for taking LumaPak Service Copilot from portfolio prototype toward a controlled customer pilot. It is written for a Swiss B2B context with pharma and food packaging considerations.
+This checklist defines the minimum governance questions for taking LumaPak Service Copilot from a fictional demo scenario toward a controlled customer pilot. It is written for a Swiss B2B context with pharma and food packaging considerations.
 
 Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
 
@@ -28,7 +28,7 @@ Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom
 - [ ] Microsoft tenant geography and Power Platform environment region are confirmed.
 - [ ] Data retention and deletion expectations are documented.
 - [ ] Cross-border access or support operations are reviewed if applicable.
-- [ ] Project documentation artifacts contain mock data only.
+- [ ] Project documentation artifacts contain scenario data only and no tenant-private identifiers.
 
 ## DLP And Connector Controls
 

@@ -73,7 +73,7 @@ Exit check:
 - Add the SharePoint document library as a knowledge source.
 - Use the source description from `docs/sharepoint-upload-manifest.md`.
 - If available, add the `Warranty Lookup` list as a knowledge source.
-- For the recorded v1 path, warranty is handled as source-grounded warranty context. A structured `LookupWarrantyBySerial` flow is optional v2 work.
+- For the recorded support path, warranty is handled as source-grounded warranty context. A structured `LookupWarrantyBySerial` flow is the next candidate if deterministic serial-number lookup is prioritized.
 - Wait after adding or changing knowledge sources before judging retrieval quality.
 
 Exit check:
@@ -120,10 +120,10 @@ Do not assume a configuration is broken until these waiting points have had time
 
 Record only after:
 
-- The full golden path has passed once without manual correction.
+- The full recorded support path has passed once without manual correction.
 - The service-case list contains only demo-safe rows.
 - Screenshots hide tenant-private URLs, account names, environment IDs, and personal details.
-- The case study language still says `portfolio prototype`, not production deployment.
+- The case study keeps production deployment separate from the recorded support path.
 
 ## Troubleshooting Notes
 
@@ -131,7 +131,7 @@ Record only after:
 - If Copilot Studio rejects a personal email address, switch to a Microsoft 365 work or school account.
 - If SharePoint retrieval is weak, shorten the active source set to the troubleshooting document first, then add the other documents back.
 - If the German answer cites the right document but misses detail, verify the `Deutschsprachige Kurzzusammenfassung` section is indexed.
-- If the warranty answer is inconsistent through natural language retrieval, build the optional `LookupWarrantyBySerial` flow and force the golden path through it.
+- If the warranty answer is inconsistent through natural language retrieval, build the optional `LookupWarrantyBySerial` flow and route the support path through it.
 - If service-case creation skips required fields, make the agent ask for missing values before tool call.
 
 ## Access References Checked

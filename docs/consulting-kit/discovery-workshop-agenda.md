@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This 90-minute workshop helps a fictional LumaPak customer team move from broad AI interest to a prioritized Copilot Studio use-case shortlist. The workshop is designed for a first customer session before implementation.
+This 90-minute workshop helps a LumaPak customer team move from broad AI interest to a prioritized Copilot Studio use-case shortlist. The workshop is designed for a first customer session before implementation.
 
 If the session includes more than six active stakeholder voices, extend the agenda to 120 minutes or split discovery and prioritization into separate meetings.
 
@@ -29,7 +29,7 @@ Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom
 | 40-55 min | Use-case ideation | Generate candidate agent use cases without judging too early. | Raw use-case list. |
 | 55-70 min | Risk and governance screen | Flag safety, validation, data access, DLP, and ownership constraints. | Risk notes per candidate. |
 | 70-85 min | Prioritization | Score the best candidates with the use-case scorecard. | Shortlist with one pilot candidate. |
-| 85-90 min | Next actions | Confirm owners, missing inputs, and timeline for prototype decision. | Action list and decision gate. |
+| 85-90 min | Next actions | Confirm owners, missing inputs, and timeline for pilot decision. | Action list and decision gate. |
 
 ## Discovery Questions
 

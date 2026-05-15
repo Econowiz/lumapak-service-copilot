@@ -1,6 +1,6 @@
 # SharePoint Upload Manifest
 
-This manifest prepares the mock source documents and structured lists for SharePoint setup. It is a planning artifact for the private Microsoft tenant, not proof that upload has already happened.
+This manifest prepares the source documents and structured lists for SharePoint setup. It is a planning artifact for the private Microsoft tenant and records what needs to be uploaded.
 
 ## Target Site
 

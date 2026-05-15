@@ -8,7 +8,7 @@ Intended audience: certified dealers, field service engineers, and second-level 
 
 This document covers selected service checks for the `LP-720 SealCheck` sealing, vacuum, and quality-check module.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real machine manual.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 

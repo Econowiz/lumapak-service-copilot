@@ -8,7 +8,7 @@ Intended audience: certified dealers, field service engineers, and service coord
 
 This document lists selected demo spare parts for the `LP-700 Series`.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real parts catalog.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 
@@ -52,7 +52,7 @@ Examples:
 
 ## Demo Spare-Part Notes
 
-`LP-SP-70-BELT-INFEED-300` is the recommended spare part for the golden demo warranty record `LP750-CH-10492`. It is valid because that `LP-750 PharmaLine` asset includes the CartonPro infeed module.
+`LP-SP-70-BELT-INFEED-300` is the recommended spare part for the recorded support-path warranty record `LP750-CH-10492`. It is valid because that `LP-750 PharmaLine` asset includes the CartonPro infeed module.
 
 If a warranty record has no recommended spare part, do not infer one from model alone. Create a service case or escalation request instead.
 

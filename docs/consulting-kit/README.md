@@ -2,11 +2,11 @@
 
 Last updated: 2026-05-13
 
-This folder contains fictional consulting deliverables for the LumaPak Service Copilot portfolio prototype.
+This folder contains consulting deliverables for the LumaPak Service Copilot fictional demo scenario.
 
-The recorded demo is intentionally a narrow working slice. It proves the Microsoft stack end to end: Copilot Studio, SharePoint knowledge, source citations, one Power Automate action, and service-case creation. This kit shows how the same prototype would be wrapped into a customer engagement: discovery, prioritization, governance, business case, and rollout.
+The recorded support path proves the Microsoft stack end to end: Copilot Studio, SharePoint knowledge, source citations, one Power Automate action, and service-case creation. This kit shows how the same agent would be wrapped into a customer engagement: discovery, prioritization, governance, business case, and rollout.
 
-Recorded demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
+Recorded walkthrough: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
 
 ## Kit Contents
 
@@ -23,10 +23,10 @@ Recorded demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.
 
 Start with the scorecard and workshop agenda. They are the lead-consulting artifacts: they show how to identify valuable work before building. The business case, governance checklist, rollout plan, and pattern library support that engagement.
 
-This kit uses mock LumaPak data only. It does not claim real customer results, production compliance, or involvement by any real customer or consulting firm.
+This kit uses LumaPak scenario data only. Measured customer results, production compliance, and customer-specific approvals would be established during a real rollout.
 
 ## Engagement Framing
 
 The recommended interview framing:
 
-> The demo is intentionally a narrow working slice. It proves the Microsoft stack end to end; Phase 2 shows the discovery, prioritization, governance, and rollout layer around it.
+> The recorded support path proves the Microsoft stack end to end. The consulting kit shows the discovery, prioritization, governance, and rollout layer around it.

@@ -1,11 +1,11 @@
 flowchart LR
   dealer["Dealer / service team"]
-  channel["Copilot Studio test pane<br/>recorded v1 demo"]
+  channel["Copilot Studio test pane<br/>recorded support path"]
   agent["Copilot Studio agent<br/>LumaPak Service Copilot"]
 
   subgraph knowledge["SharePoint knowledge"]
-    docs["Document library<br/>8 mock service documents"]
-    warrantyData["Seeded warranty context<br/>source-grounded demo data"]
+    docs["Document library<br/>8 service documents"]
+    warrantyData["Seeded warranty context<br/>source-grounded scenario data"]
     casesList["SharePoint List<br/>Service cases"]
   end
 
@@ -14,9 +14,9 @@ flowchart LR
   end
 
   subgraph publicArtifact["Project documentation artifact"]
-    repo["GitHub repo<br/>Mock docs, schemas, sample data"]
-    kit["Phase 2 consulting kit<br/>Workshop, scorecard, governance"]
-    caseStudy["Case study<br/>Loom demo recording"]
+    repo["GitHub repo<br/>Docs, schemas, sample data"]
+    kit["Consulting kit<br/>Workshop, scorecard, governance"]
+    caseStudy["Case study<br/>Loom walkthrough"]
   end
 
   dealer --> channel
@@ -28,9 +28,9 @@ flowchart LR
   repo -.documents source.-> docs
   repo -.CSV seed data.-> warrantyData
   repo -.schema.-> casesList
-  agent -.demo evidence.-> caseStudy
+  agent -.walkthrough evidence.-> caseStudy
 
-  subgraph future["Future state, not v1"]
+  subgraph future["Future state, not current scope"]
     teams["Teams channel"]
     warrantyFlow["Structured warranty lookup flow"]
     erp["ERP integration<br/>Assets, orders, spare parts"]

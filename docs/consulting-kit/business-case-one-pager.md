@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This one-pager shows how a LumaPak-style customer could reason about the value of a Copilot Studio service agent. All numbers below are mocked assumptions for portfolio modeling. They are not measured customer results.
+This one-pager shows how a LumaPak-style customer could reason about the value of a Copilot Studio service agent. All numbers below are modeled assumptions for the fictional demo scenario. They are not measured customer results.
 
 Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
 
@@ -10,7 +10,7 @@ Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom
 
 Certified dealers contact LumaPak support for recurring machine issues, warranty context, and escalation guidance. Many questions are answerable from existing manuals and support documents, but the current workflow depends on manual document search and inconsistent ticket intake.
 
-The v1 agent proves a narrower workflow:
+The recorded support path proves a narrower workflow:
 
 - Answer `E142` from SharePoint knowledge.
 - Return warranty context for `LP750-CH-10492`.
@@ -52,8 +52,8 @@ The v1 agent proves a narrower workflow:
 - No measured production ROI.
 - No real LumaPak customer data.
 - No measured downtime reduction.
-- No claim that the v1 prototype is production-compliant.
-- No claim that all dealer questions can be automated.
+- Production compliance remains a rollout gate, not an assumption in this model.
+- Some dealer questions will still need human support or system-of-record lookup.
 
 ## Funding Logic
 

@@ -1,6 +1,6 @@
 # Service Cases Schema
 
-Target v1 storage is a SharePoint List unless Dataverse becomes materially easier during Power Automate setup. This schema must match `data/data-contract.md` and `demo/golden-path.md`.
+Target initial storage is a SharePoint List unless Dataverse becomes materially easier during Power Automate setup. This schema must match `data/data-contract.md` and `demo/golden-path.md`.
 
 ## List Purpose
 

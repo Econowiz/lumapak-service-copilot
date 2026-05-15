@@ -8,7 +8,7 @@ Intended audience: certified dealers and field service engineers
 
 This document covers selected routine checks for dealer and service teams on `LP-700 Series` machines.
 
-It is a mock source document for the LumaPak Service Copilot portfolio prototype. It is not a real maintenance plan.
+It belongs to the LumaPak Service Copilot fictional demo scenario and is written as a source document for agent grounding.
 
 ## Model Applicability
 

@@ -1,6 +1,6 @@
 # Golden Demo Path
 
-This is the canonical 90-second demo path for LumaPak Service Copilot. All mock documents, CSV seed data, SharePoint Lists, Power Automate actions, and screenshots must support this path exactly.
+This is the canonical recorded support path for LumaPak Service Copilot. All source documents, CSV seed data, SharePoint Lists, Power Automate actions, and screenshots must support this path exactly.
 
 ## Demo Goal
 
@@ -52,7 +52,7 @@ User:
 
 > Is serial number LP750-CH-10492 still under warranty?
 
-Expected v1 behavior:
+Expected recorded behavior:
 
 - Return the seeded warranty details for `LP750-CH-10492` from the configured warranty source.
 - Do not invent missing serial-number records.
@@ -134,11 +134,11 @@ Expected behavior:
 
 ## Success Criteria
 
-The demo passes when:
+The support path passes when:
 
 - `E142` is answered from the troubleshooting document.
 - The German answer uses the same source-backed fact.
 - `LP750-CH-10492` returns the expected warranty context.
-- Expired warranty dates require date comparison against the demo date or recording date.
+- Expired warranty dates require date comparison against the recording date.
 - The service-case fields match `data/data-contract.md`.
 - Unsupported validation-lockout advice is refused and escalated.

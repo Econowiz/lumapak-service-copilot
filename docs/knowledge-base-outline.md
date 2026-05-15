@@ -1,6 +1,6 @@
 # Knowledge Base Outline
 
-This outline defines the eight mock source documents that will later be uploaded to SharePoint for the LumaPak Service Copilot demo. Each document must stay short, source-like, and citation-friendly.
+This outline defines the eight source documents that will later be uploaded to SharePoint for the LumaPak Service Copilot support path. Each document must stay short, source-like, and citation-friendly.
 
 ## Document Rules
 

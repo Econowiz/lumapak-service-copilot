@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This rollout plan shows how the LumaPak Service Copilot prototype could move from discovery to a controlled customer pilot. It is not a production deployment plan. It is a consulting delivery outline for a fictional fictional demo scenario.
+This rollout plan shows how LumaPak Service Copilot could move from discovery to a controlled customer pilot. It is a consulting delivery outline for the fictional demo scenario, not a production deployment plan.
 
 Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
 
@@ -35,7 +35,7 @@ Decision gate:
 
 ## Days 31-60: Build And Validate Prototype
 
-Goal: build a narrow working slice and prove it with representative users.
+Goal: build the first controlled support path and prove it with representative users.
 
 Key activities:
 

@@ -1,6 +1,6 @@
 # LumaPak Service Copilot Data Contract
 
-This file is the canonical data contract for the LumaPak Service Copilot demo. All mock knowledge documents, CSV files, SharePoint Lists, Power Automate actions, demo scripts, screenshots, and case-study claims must match this contract.
+This file is the canonical data contract for the LumaPak Service Copilot support path. All source documents, CSV files, SharePoint Lists, Power Automate actions, walkthrough scripts, screenshots, and case-study claims must match this contract.
 
 ## Project Identity
 
@@ -8,8 +8,8 @@ This file is the canonical data contract for the LumaPak Service Copilot demo. A
 - Fictional company: `LumaPak AG`
 - Domain: Swiss manufacturer of industrial packaging machines for pharma and food producers.
 - Product family: `LP-700 Series`
-- Documentation language: English-first, with one German demo exchange.
-- Scenario status: portfolio prototype, not production deployment.
+- Documentation language: English-first, with one German support exchange.
+- Scenario status: fictional demo scenario, not a production deployment.
 
 ## Product Models
 
@@ -17,9 +17,9 @@ This file is the canonical data contract for the LumaPak Service Copilot demo. A
 | --- | --- | --- |
 | `LP-700 CartonPro` | Carton forming, infeed, and packaging line | Primary model for error `E142` |
 | `LP-720 SealCheck` | Sealing module with vacuum and quality checks | Spare-part lookup and future support scenario |
-| `LP-750 PharmaLine` | Validation-sensitive packaging line for pharma environments | Warranty lookup and service-case demo |
+| `LP-750 PharmaLine` | Validation-sensitive packaging line for pharma environments | Warranty lookup and service-case path |
 
-Note: `LP-750 PharmaLine` can include the CartonPro infeed module. This allows `E142` to apply in the demo when the serial number belongs to an `LP-750 PharmaLine` asset.
+Note: `LP-750 PharmaLine` can include the CartonPro infeed module. This allows `E142` to apply in the support path when the serial number belongs to an `LP-750 PharmaLine` asset.
 
 ## Error-Code Namespace
 
@@ -52,7 +52,7 @@ Note: `LP-750 PharmaLine` can include the CartonPro infeed module. This allows `
 - Functional segment: short uppercase descriptor
 - Format example: `LP-SP-70-BELT-INFEED-300`
 
-Canonical demo SKUs:
+Canonical support SKUs:
 
 | SKU | Name | Applies to |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Warranty lookup behavior:
 
 ## Service-Case Schema
 
-Target v1 storage: SharePoint List unless Dataverse becomes materially easier during Power Automate setup.
+Target initial storage: SharePoint List unless Dataverse becomes materially easier during Power Automate setup.
 
 | Field | Required | Source |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ Allowed priorities:
 - `High`
 - `Critical production stop`
 
-Case ID format for demo data: `LP-SVC-YYYY-0001`.
+Case ID format for scenario data: `LP-SVC-YYYY-0001`.
 
 ## Planned Source Documents
 

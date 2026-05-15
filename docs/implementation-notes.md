@@ -1,6 +1,6 @@
 # Implementation Notes
 
-These notes describe the intended v1 setup for LumaPak Service Copilot. They are written for a private Microsoft tenant build and a project repository. They do not claim a production deployment.
+These notes describe the Microsoft tenant setup for LumaPak Service Copilot. They are written for a private tenant build and a project repository.
 
 ## Reference Docs Checked
 
@@ -25,7 +25,7 @@ Build one working service workflow before adding future-state integrations:
 4. create service case `LP-SVC-2026-0001`
 5. refuse validation-lockout bypass advice and offer escalation
 
-Do not add ERP, CRM, Azure AI Search, dealer portal, or multimodal support in v1.
+Keep ERP, CRM, Azure AI Search, dealer portal, and multimodal support as roadmap decisions until the first support path is stable.
 
 ## SharePoint Setup
 
@@ -105,7 +105,7 @@ Agent name:
 
 Agent description:
 
-> Helps certified dealers and service teams answer LP-700 Series technical questions, check warranty status, and create structured escalation cases. Uses mock LumaPak documentation and sample SharePoint Lists for a portfolio prototype.
+> Helps certified dealers and service teams answer LP-700 Series technical questions, check warranty status, and create structured escalation cases. Uses LumaPak scenario documentation and sample SharePoint Lists for the project package.
 
 Core instruction:
 
@@ -124,7 +124,7 @@ Tools:
 
 Status:
 
-Not implemented in the recorded v1 demo. The recorded demo uses source-grounded warranty context for `LP750-CH-10492`. This flow remains the preferred v2 improvement if the prototype needs deterministic serial-number lookup through a SharePoint List.
+Not implemented in the recorded support path. The recorded walkthrough uses source-grounded warranty context for `LP750-CH-10492`. This flow remains the preferred improvement if deterministic serial-number lookup through a SharePoint List is prioritized.
 
 Purpose:
 
@@ -235,11 +235,11 @@ Required checks:
 
 ## Governance Notes
 
-- Repository contains mock data only.
+- Repository contains scenario data only and no tenant-private identifiers.
 - Microsoft tenant, SharePoint URLs, flow IDs, environment names, and screenshots with private tenant details must stay out of the repository.
 - SharePoint permissions remain the access layer for knowledge and list content.
 - Screenshots must be reviewed before publishing.
-- The case study should say "portfolio prototype" and not "production deployment".
+- The case study should distinguish the recorded support path from production deployment.
 
 ## Future State
 

@@ -1,6 +1,6 @@
 # Implementation Notes
 
-These notes describe the Microsoft tenant setup for LumaPak Service Copilot. They are written for a private tenant build and a project repository.
+These notes describe the Microsoft tenant setup for LumaPak Service Copilot. They are written for a tenant demo build and project repository.
 
 ## Reference Docs Checked
 

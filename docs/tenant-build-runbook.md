@@ -1,6 +1,6 @@
 # Tenant Build Runbook
 
-This runbook turns the local LumaPak artifacts into the private Microsoft tenant demo. It is a working checklist, not a public deployment claim.
+This runbook turns the local LumaPak artifacts into the Microsoft tenant demo. It is a working checklist, not a production deployment claim.
 
 ## Build Principle
 

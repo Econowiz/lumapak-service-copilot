@@ -127,7 +127,7 @@ A short list of decisions that came up during the build:
 
 ## Consulting delivery layer
 
-The recorded path proves the Microsoft stack end to end; the consulting kit shows the discovery, prioritization, governance, and rollout layer around it.
+The recorded path proves the Microsoft stack end to end; the consulting kit shows the delivery layer around the customer engagement.
 
 The kit is separate from the deployed agent scope. It shows the consulting artifacts that would surround a real engagement:
 

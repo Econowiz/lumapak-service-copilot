@@ -13,7 +13,7 @@ flowchart LR
     caseFlow["CreateServiceCase flow<br/>Input: golden-path case fields<br/>Output: case ID"]
   end
 
-  subgraph publicArtifact["Project documentation artifact"]
+  subgraph projectArtifact["Project documentation artifact"]
     repo["GitHub repo<br/>Docs, schemas, sample data"]
     kit["Consulting kit<br/>Workshop, scorecard, governance"]
     caseStudy["Case study<br/>Loom walkthrough"]
@@ -52,10 +52,10 @@ flowchart LR
   classDef store fill:#ecfdf5,stroke:#059669,color:#111827
   classDef flow fill:#fff7ed,stroke:#ea580c,color:#111827
   classDef future fill:#f8fafc,stroke:#94a3b8,color:#475569,stroke-dasharray: 4 4
-  classDef public fill:#f5f3ff,stroke:#7c3aed,color:#111827
+  classDef artifact fill:#f5f3ff,stroke:#7c3aed,color:#111827
 
   class dealer,channel,agent current
   class docs,warrantyData,casesList store
   class caseFlow flow
   class teams,warrantyFlow,erp,crm,search,portal,analytics future
-  class repo,kit,caseStudy public
+  class repo,kit,caseStudy artifact

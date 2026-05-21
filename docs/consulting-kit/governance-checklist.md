@@ -28,7 +28,7 @@ Reference demo: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom
 - [ ] Microsoft tenant geography and Power Platform environment region are confirmed.
 - [ ] Data retention and deletion expectations are documented.
 - [ ] Cross-border access or support operations are reviewed if applicable.
-- [ ] Project documentation artifacts contain scenario data only and no tenant-private identifiers.
+- [ ] Project artifacts contain scenario data only and no tenant-private identifiers.
 
 ## DLP And Connector Controls
 

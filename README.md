@@ -2,7 +2,7 @@
 
 LumaPak Service Copilot models a Microsoft Copilot Studio engagement for a Swiss industrial packaging-machine manufacturer. It shows how dealer and service teams can resolve technical issues, check warranty context, and create structured service cases through Power Automate.
 
-This repository contains the project documentation package. The Microsoft 365 tenant, Copilot Studio environment, SharePoint site, and Power Automate flow are kept private.
+This repository contains documentation, sample data, and scenario assets. The Microsoft 365 tenant, Copilot Studio environment, SharePoint site, and Power Automate flow are kept private.
 
 Recorded walkthrough: [LumaPak Service Copilot | Copilot Studio Demo](https://www.loom.com/share/a63059ae3c0d4deeb6125eae778b6612)
 
@@ -26,11 +26,11 @@ The consulting kit packages the customer-engagement layer around the agent: disc
 
 ## Scope Boundary
 
-The repo uses a fictional demo scenario and seed data. It does not include real customer data, tenant-private identifiers, a production deployment, or involvement by Online Consulting AG or any real customer. ERP, CRM, dealer portal, and Azure AI Search integration are treated as roadmap decisions, not implemented scope.
+The repo uses a fictional scenario and seed data. It does not include real customer data, tenant-private identifiers, a production deployment, or involvement by Online Consulting AG or any real customer. ERP, CRM, dealer portal, and Azure AI Search integration are treated as roadmap decisions, not implemented scope.
 
 ## Consulting Kit
 
-The recorded path proves the Microsoft stack end to end. The consulting kit shows the discovery, prioritization, governance, and rollout layer around it.
+The recorded path proves the Microsoft stack end to end. The consulting kit documents the discovery, prioritization, governance, and rollout artifacts that would surround a customer engagement.
 
 The consulting kit lives in [`docs/consulting-kit/`](docs/consulting-kit/). It contains the customer-facing delivery artifacts for the scenario:
 
